@@ -1,8 +1,8 @@
 ---
 name: Bug report
 about: Create a report to help us improve
-title: ''
-labels: ''
+title: '[Bug] '
+labels: 'bug'
 assignees: ''
 
 ---
@@ -26,9 +26,6 @@ What actually happened? Did the game crash, freeze, or do something weird?
 If you can, add screenshots or paste any error messages or crash logs here.
 
 (Paste logs here)
-
-pgsql
-Copy code
 
 ## Minecraft Loader
 Which Minecraft loader were you using?
